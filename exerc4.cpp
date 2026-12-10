@@ -1,6 +1,12 @@
 #include <iostream>
 using namespace std;
 
+//Exercício 4: Leitura de Dados com Espaços 
+//Crie um programa que leia o nome completo de um aluno contendo espaços (utilizando
+//getline(cin, nome) ), sua idade ( int ) e sua nota final ( float ). Em seguida, converta a nota
+//final (float) para std::string usando to_string e exiba uma mensagem formatada de
+//confirmação contendo todos os dados inseridos. 
+
 int main(){
     string nome;
     cout<<"Insira Seu Nome Completo: ";

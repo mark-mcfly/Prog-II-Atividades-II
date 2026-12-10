@@ -1,5 +1,12 @@
 #include <iostream>
 
+//Exercício 6: Manipulação de Namespaces 
+//Crie dois namespaces chamados Geometria::Retangulo e Geometria::Circulo (namespaces
+//aninhados). No namespace Retangulo , crie a função calcularArea(double b, double h) . No
+//namespace Circulo , crie a função calcularArea(double r) usando const double PI =
+//3.14159 . No main , demonstre o uso das duas funções de 3 formas diferentes: via nome totalmente
+//qualificado, via declaração using específica e via diretiva using namespace .
+
 namespace Geometria {
     namespace Retangulo {
         double calcularArea(double b, double h) {

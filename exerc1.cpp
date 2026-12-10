@@ -1,6 +1,10 @@
 #include <iostream>
 using namespace std;
-
+//Exercício 1: Tabela de Tipos e Modificadores BÁSICO
+//Escreva um programa em C++ que declare variáveis utilizando os principais tipos primitivos e
+//modificadores vistos em aula: char , int , float , double , bool , short , long e unsigned
+//int . Atribua valores a cada uma delas e exiba no terminal o tipo, o valor armazenado e o tamanho em
+//bytes ocupado na memória (utilize o operador sizeof ).
 int main(){
     char palavra ='A';
     cout << "Tipo: char, Valor: " << palavra << ", Tamanho: " << sizeof(palavra) << " bytes" << endl;
